@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanapol Kositsurungkakul | Portfolio</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        header {
+            background: #2c3e50;
+            color: #ffffff;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        section {
+            padding: 2rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        section:last-child {
+            border-bottom: none;
+        }
+        h1 { margin: 0; font-size: 2.5rem; }
+        h2 { color: #2c3e50; }
+        .contact-links a {
+            color: #3498db;
+            text-decoration: none;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+        .contact-links a:hover { text-decoration: underline; }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Tanapol Kositsurungkakul</h1>
+    <p>Professional Profile & Portfolio</p>
+</header>
+
+<div class="container">
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! I am <strong>Tanapol Kositsurungkakul</strong>. I am passionate about technology and 
+            solving complex problems through innovative solutions. This space serves as a brief 
+            introduction to my work and professional background.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Expertise</h2>
+        <ul>
+            <li>Project Management & Coordination</li>
+            <li>Software Development / Data Analysis</li>
+            <li>Strategic Planning</li>
+            <li>Cross-functional Team Leadership</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Connect With Me</h2>
+        <p>Feel free to reach out for collaborations or inquiries.</p>
+        <div class="contact-links">
+            <a href="mailto:email@example.com">Email Me</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">GitHub</a>
+        </div>
+    </section>
+</div>
+
+<footer>
+    &copy; 2026 Tanapol Kositsurungkakul. Built with simplicity.
+</footer>
+
+</body>
+</html>
